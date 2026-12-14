@@ -3,11 +3,7 @@
 #
 
 list(APPEND FLUTTER_PLUGIN_LIST
-  connectivity_plus
-  objectbox_flutter_libs
-  permission_handler_windows
-  screen_retriever_windows
-  window_manager
+  shared_database_windows
 )
 
 list(APPEND FLUTTER_FFI_PLUGIN_LIST
